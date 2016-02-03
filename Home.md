@@ -6,27 +6,27 @@ Make: Getting Started with p5.js - http://www.amazon.com/Make-Interactive-Graphi
 HTML & CSS - http://www.htmlandcssbook.com/
 Javascript - http://www.javascriptbook.com/
 
-Videos
+Videos:
 p5.js Kadenza Course - https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js/info 
 Shiffman Vimeo Channel — no ads https://vimeo.com/channels/learningp5js/
 Shiffman Youtube playlist — has ads https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
 
-p5.js Recourses
+p5.js:
 Debugging Tutorial - http://p5js.org/tutorials/debugging/
 On Github - https://github.com/processing/p5.js
 CDN - https://cdnjs.com/libraries/p5.js
 Forum - https://forum.processing.org/two/
 
-HTML & CSS Resources:
+HTML & CSS:
 Mozilla HTML Element Reference - https://developer.mozilla.org/en-US/docs/Web/HTML/Element
 
-Javascript Resources:
+Javascript:
 Javascript Basics (p5.js github) - https://github.com/processing/p5.js/wiki/JavaScript-basics
 
-Website Tools
+Website Tools:
 Cactus (Mac) - http://cactusformac.com/
 
-Mac Apps
+Mac Apps:
 Caffeine - http://lightheadsw.com/caffeine/
 NoSleep - https://code.google.com/p/macosx-nosleep-extension/
 Helium - http://heliumfloats.com/
@@ -37,59 +37,59 @@ ocenaudio - http://www.ocenaudio.com.br/
 Audacity - http://sourceforge.net/projects/audacity/
 
 
-Javascript
+Javascript:
 Javascript Garden - https://bonsaiden.github.io/JavaScript-Garden/
 
-Debugging
+Debugging:
 Searchcode - https://searchcode.com/
 
-Kinect
+Kinect:
 KinectA - http://kinecta.mihoo.de/
 OSCeleton - https://github.com/Sensebloom/OSCeleton
 Synapse - http://synapsekinect.tumblr.com/post/6307790318/synapse-for-kinect
 TSPS - http://www.tsps.cc/
 
-D3
+D3:
 Mbostock’s blocks http://bl.ocks.org/mbostock
 
-Color
+Color:
 Text & Background color chooser - http://jxnblk.com/colorable/demos/text/
 
-SF Artist Resources
+SF Artist Resources:
 SF Artist Network / Calls for Artists  - http://www.sfartistnetwork.org/calls-for-artists.html
 
-Online Communities
+Online Communities:
 Hackester.io - http://www.hackster.io/
 CreativeCoding on Reddit - https://www.reddit.com/r/creativecoding/
 Instructables - 
 
-3D Resources
+3D Resources:
 Archive3D - http://archive3d.net/
 
-WebGL
+WebGL:
 Pixel Shaders - http://pixelshaders.com/
 WebGL Playground - http://webglplayground.net/
 ShaderToy - https://www.shadertoy.com/
 
-OSC
+OSC:
 OSC Datamonitor - http://www.kasperkamperman.com/blog/osc-datamonitor/
 TouchOSC - http://hexler.net/software/touchosc
    
-Computer Vision
+Computer Vision:
 CCV - http://ccv.nuigroup.com/
 FaceOSC - https://github.com/kylemcdonald/ofxFaceTracker/downloads
 FaceOSC Templates - https://github.com/CreativeInquiry/FaceOSC-Templates
 
-Attribution
+Attribution:
 Choose a License - http://choosealicense.com/
 
 
-openFrameworks
+openFrameworks:
 ofxAddons - http://www.ofxaddons.com/categories
 
-pureData
+pureData:
 WebPd - https://b2renger.github.io/
 
-Arduino
+Arduino:
 123d Circuits - https://123d.circuits.io/
 
