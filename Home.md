@@ -1,5 +1,4 @@
-Welcome to the Creative-Code-Resources wiki!
-
+Resources
 
 Books:
 Make: Getting Started with p5.js - http://www.amazon.com/Make-Interactive-Graphics-JavaScript-Processing/dp/1457186772/
