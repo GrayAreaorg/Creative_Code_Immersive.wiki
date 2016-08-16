@@ -27,7 +27,7 @@ Week | Topic | Teacher | Class 1 |Class 2 | Class 3
  8 | Three.js | Marpi | 11/1 | 11/3 | 11/5 
  9 | Interactive Objects | Mark Hellar  | 11/8 | 11/10 | 11/12
  10 | Projection Mapping |	Taurin Baurerra | 11/15 | 11/16 | 11/19
- 11 |	Break for Development Time |
+ 11 |	Development Time |
  	
 #####INSTALLATION: 
 Tuesday November 29th
