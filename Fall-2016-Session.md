@@ -4,7 +4,7 @@
 ##**CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
 **September 13th - November 30th**
 
-## 1.1 SCHEDULE
+## SCHEDULE
 
 Each week focuses on a new creative creative code technique with 10 hours of
 instruction distributed over three sessions:
@@ -32,7 +32,7 @@ Tuesday November 29th
 Wednsday November 30th (7pm - 10pm)
 
 <br>
-## 1.2 CLASSES
+## CLASSES
 
 #####OVERVIEW  
 In addition to the technical objectives listed, each class contains artistic prompts to challenge your creative code development within the current week’s topic.  In addition, through the immersive Instructors will introduce and examine current creative code works for class discussion.
