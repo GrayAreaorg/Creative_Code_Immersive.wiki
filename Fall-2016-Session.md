@@ -1,7 +1,7 @@
 <br>
 ![Gray Area Logo](https://raw.githubusercontent.com/GrayAreaorg/Education/master/img/ga-banner-logo-left-gray.png)
 <br>
-##**Creative Code Immersive:<br>FALL 2016 SESSION**  
+##**CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
 **September 13th - November 30th**
 
 ## 1.1 SCHEDULE
@@ -13,22 +13,22 @@ Classes: **Tuesdays & Thursdays (6pm – 9pm)** & **Saturdays (12pm – 4pm)**.
   
 Week | Topic | Teacher | Class 1 |Class 2 | Class 3 
 ---- | ---- | ---- 	| ---- | ---- | ----
- 1 | Web Skills |  ___  	| 9/13 | 9/15 | 9/17
+ 1 | Web Skills |  TBD  	| 9/13 | 9/15 | 9/17
  2 | P5.js | 	Chelley Sherman | 9/20	| 9/22 | 9/24 
- 3 | Javascript | ___ 	| 9/27	| 9/29 | 10/1 
+ 3 | Javascript | TBD 	| 9/27	| 9/29 | 10/1 
  4 | Project Development | Chelley Sherman | 10/4 | 10/6 | 10/8 
  5 | Physical Computing | Mark Hellar | 10/11 | 10/13 | 10/15
- 6 | Data | ___ | 10/18 | 10/20 | 10/22 
+ 6 | Data | TBD | 10/18 | 10/20 | 10/22 
  7 | Node.js | Mark Hellar  | 10/25 | 10/27 | 10/29
- 8 | Three.js | ___ | 11/1 | 11/3 | 11/5 
+ 8 | Three.js | TBD | 11/1 | 11/3 | 11/5 
  9 | Interactive Objects | Mark Hellar  | 11/8 | 11/10 | 11/12
  10 | Projection Mapping | Taurin Barrera | 11/15 | 11/16 | 11/19
  11 |	Development Time |
  	
-#####INSTALLATION: 
+**#####INSTALLATION:**
 Tuesday November 29th
 
-#####SHOWCASE: 
+**#####SHOWCASE:** 
 Wednsday November 30th (7pm - 10pm)
 
 <br>
