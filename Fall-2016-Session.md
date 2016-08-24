@@ -20,7 +20,7 @@ Week | Topic | Teacher | Class 1 |Class 2 | Class 3
  5 | Physical Computing | Mark Hellar | 10/11 | 10/13 | 10/15
  6 | Data | ___ | 10/18 | 10/20 | 10/22 
  7 | Node.js | Mark Hellar  | 10/25 | 10/27 | 10/29
- 8 | Three.js | Marpi | 11/1 | 11/3 | 11/5 
+ 8 | Three.js | ___ | 11/1 | 11/3 | 11/5 
  9 | Interactive Objects | Mark Hellar  | 11/8 | 11/10 | 11/12
  10 | Projection Mapping | Taurin Barrera | 11/15 | 11/16 | 11/19
  11 |	Development Time |
