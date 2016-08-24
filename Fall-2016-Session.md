@@ -1,7 +1,7 @@
 <br>
 ![Gray Area Logo](https://raw.githubusercontent.com/GrayAreaorg/Education/master/img/ga-banner-logo-left-gray.png)
 <br>
-##**CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
+#**CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
 **September 13th - November 30th**
 
 ## SCHEDULE
