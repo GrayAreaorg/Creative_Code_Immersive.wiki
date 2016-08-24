@@ -1,7 +1,7 @@
 <br>
 ![Gray Area Logo](https://raw.githubusercontent.com/GrayAreaorg/Education/master/img/ga-banner-logo-left-gray.png)
 <br>
-##**CCI:<br>FALL 2016 SESSION**  
+##**Creative Code Immersive:<br>FALL 2016 SESSION**  
 **September 13th - November 30th**
 
 ## 1.1 SCHEDULE
