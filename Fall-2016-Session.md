@@ -41,15 +41,15 @@ In addition to the technical objectives listed, each class contains artistic pro
 * Overview of debugging recourses and techniques
 * Introduction to Github and Codepen for version control
 
+#####Javascript I
+* Overview of foundational programing elements (functions, variable, for loops, objects, etc..)
+* JQUERY
+
 #####P5.js 
 * Creating animations
 * Using interaction to control media (Sound, Video, SVGs, GIFs, etc..)
 * Generating Art from Data
 * Finding, adding and integrating other Javascript libraries
-
-#####Javascript
-* Overview of foundational programing elements (functions, variable, for loops, objects, etc..)
-* JQUERY
 
 #####Project Development
 * Creating presentations in Reveal.js
@@ -68,7 +68,7 @@ In addition to the technical objectives listed, each class contains artistic pro
 * Driving High Powered Circuits with a Transistor
 * Motion Control 
 
-#####Data
+#####Javascript II
 * Asychronous Programing
 * API INtervace with REST
 * Cleaning and Parsing existing data sets
