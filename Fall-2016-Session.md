@@ -4,7 +4,7 @@
 **##CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
 **September 13th - November 30th**
 
-### SCHEDULE
+## SCHEDULE
 
 Each week focuses on a new creative creative code technique with 10 hours of
 instruction distributed over three sessions:
@@ -25,14 +25,11 @@ Week | Topic | Teacher | Class 1 |Class 2 | Class 3
  10 | Projection Mapping | Taurin Barrera | 11/15 | 11/16 | 11/19
  11 | Development Time |
  	
-**#####INSTALLATION:**
-Tuesday November 29th
-
-**#####SHOWCASE:** 
-Wednsday November 30th (7pm - 10pm)
+**INSTALLATION:** Tuesday November 29th
+**SHOWCASE:** Wednesday November 30th (7pm - 10pm)
 
 <br>
-### CLASSES
+## CLASSES
 
 #####OVERVIEW  
 In addition to the technical objectives listed, each class contains artistic prompts to challenge your creative code development within the current week’s topic.  In addition, through the immersive Instructors will introduce and examine current creative code works for class discussion.
