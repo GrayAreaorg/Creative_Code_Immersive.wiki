@@ -1,16 +1,17 @@
 <br>
 ![Gray Area Logo](https://raw.githubusercontent.com/GrayAreaorg/Education/master/img/ga-banner-logo-left-gray.png)
 <br>
-**##CREATIVE CODE IMMERSIVE:<br>FALL 2016 SESSION**  
-**September 13th - November 30th**
+# CREATIVE CODE IMMERSIVE:<br> FALL 2016 SESSION
 
-## SCHEDULE
+<br>
+## **SCHEDULE**
+
+Session Dates: **September 13th - November 30th**
+Classes: **Tuesdays & Thursdays (6pm – 9pm)** & **Saturdays (12pm – 4pm)**. 
 
 Each week focuses on a new creative creative code technique with 10 hours of
 instruction distributed over three sessions:
    
-Classes: **Tuesdays & Thursdays (6pm – 9pm)** & **Saturdays (12pm – 4pm)**. 
-  
 Week | Topic | Teacher | Class 1 |Class 2 | Class 3 
 ---- | ---- | ---- | ---- | ---- | ----
  1 | Web Skills | TBD | 9/13 | 9/15 | 9/17
