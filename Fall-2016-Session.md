@@ -26,6 +26,7 @@ Week | Topic | Teacher | Class 1 |Class 2 | Class 3
  11 | Development Time |
  	
 **INSTALLATION:** Tuesday November 29th
+<br>
 **SHOWCASE:** Wednesday November 30th (7pm - 10pm)
 
 <br>
