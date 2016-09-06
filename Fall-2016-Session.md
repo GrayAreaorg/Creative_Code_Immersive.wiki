@@ -6,7 +6,7 @@
 <br>
 ## **SCHEDULE**
 
-Session Dates: **September 13th - November 30th**
+Session Dates: **September 13th - November 30th** <br>
 Classes: **Tuesdays & Thursdays (6pm – 9pm)** & **Saturdays (12pm – 4pm)**. 
 
 Each week focuses on a new creative creative code technique with 10 hours of
@@ -37,14 +37,13 @@ Week | Topic | Teacher | Class 1 |Class 2 | Class 3
 In addition to the technical objectives listed, each class contains artistic prompts to challenge your creative code development within the current week’s topic.  In addition, through the immersive Instructors will introduce and examine current creative code works for class discussion.
 
 #####Web Skills
-* HTML, CSS, JS
-* Creating a web development workflow
+* Establishing a web development workflow using HTML, CSS, JS
 * Overview of debugging recourses and techniques
-* Introduction to Github and Codepen for version control
+* Introduction to Github and Codepen for collaboration
 
 #####Javascript I
 * Overview of foundational programing elements (functions, variable, for loops, objects, etc..)
-* JQUERY
+* Introduction to JQUERY
 
 #####P5.js 
 * Creating animations
@@ -63,15 +62,14 @@ In addition to the technical objectives listed, each class contains artistic pro
 #####Physical Computing
 * Arduino Development Environment
 * Soldering
+* Prototyping with Protoboards
 * Overview of most common sensors & actuators
 * Digital vs Analog
 * Pulse Width Modulation (PWM)
-* Driving High Powered Circuits with a Transistor
-* Motion Control 
 
 #####Javascript II
-* Asychronous Programing
-* API INtervace with REST
+* Asynchronous Programing
+* API Interfaces with REST
 * Cleaning and Parsing existing data sets
 * Overview of common approaches to using data as a visual language
 * Visualizing realtime Data with APIs
@@ -79,22 +77,22 @@ In addition to the technical objectives listed, each class contains artistic pro
 #####Node.js
 * Overview of server side programing
 * Using the Console
-* Creating a web serivce
+* Creating a web service
 * Package Managers
 * Networking Arduinos with Johnny5 (Firmata) and Websockets
 * Controlling a webpage with OSC (Open Sound Control)
 * Structuring creative code works for multiple users
 
+#####Physical Computing II
+* Motors
+* Driving High Powered Circuits with a Transistor
+* Controlling LEDs
+
 #####Interactive Environments
 * Using MQTT
 * Networking Sensors
 * Creating an interactive space
-* Prototyping for an engaging experiance 
-
-#####Three.js
-* Creating Meshes
-* 3D lighting techniques
-* Developing virtual worlds for Google Cardboard
+* Prototyping for an engaging experience 
 
 #####Projection Mapping
 * Corner Pin, Mesh Mapping and Structured Light Techniques
